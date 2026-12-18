@@ -176,59 +176,17 @@ Mobile app. PlyrPass brings skill ratings, DUPR, progress tracking, and live mat
 
 ---
 
-### Oceanova Yachts (formerly Crucero)
-https://oceanovayachts.com/
+### ZTM Biz
+https://ztmsolutions.com
 
-Digital marketplace connecting yacht renters with verified agents for direct booking of premium yachts worldwide.
-
----
-
-### Ocadido
-https://ocadido.com
-
-Online platform development and maintenance.
+SaaS ERP platform for Philippine businesses — FinLedger for accounting, Laundrify for laundry shops, and MedLedger for clinics, with BIR forms and VAT handled.
 
 ---
 
-### Spacio
-https://spacio.es
+### Pronto
+https://prontoph.com
 
-Web platform support and backend development.
-
----
-
-### AppTech Gateway Portal
-https://apptechgatewayportal.com
-
-Enterprise portal and backend services.
-
----
-
-### Flowers For Everyone
-https://flowersforeveryone.co.za
-
-Laravel ecommerce backend development.
-
----
-
-### AppTech Gateway
-https://apptechgateway.com
-
-Business and platform development.
-
----
-
-### Avazoo
-https://avazoo.com
-
-Backend API systems for mobile applications.
-
----
-
-### Pic-a-talk
-https://pic-a-talk.com
-
-Startup mobile application development.
+Booking platform for ID-verified pros in the Philippines — plumbers, electricians, aircon technicians, cleaners, designers, and virtual assistants, with upfront pricing.
 
 ---
 
@@ -239,10 +197,40 @@ Software and website development agency projects.
 
 ---
 
-### Speedroo Racing
-https://speedrooracing.com
+### Pic-a-talk
+https://pic-a-talk.com
 
-Web development and maintenance.
+Startup mobile application development.
+
+---
+
+## Also Worked On
+
+### Oceanova Yachts (formerly Crucero)
+https://oceanovayachts.com/
+
+Digital marketplace connecting yacht renters with verified agents for direct booking of premium yachts worldwide.
+
+---
+
+### Avazoo
+https://avazoo.com
+
+Backend API systems for mobile applications.
+
+---
+
+### Spacio
+https://spacio.es
+
+Web platform support and backend development.
+
+---
+
+### Flowers For Everyone
+https://flowersforeveryone.co.za
+
+Laravel ecommerce backend development.
 
 ---
 
